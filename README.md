@@ -1,6 +1,6 @@
 # BSCP-Guide
 
-I was introduced to the invaluable BSCP guides, such as those by [JuanBotes](https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study) and [DingyShark](https://github.com/DingyShark/BurpSuiteCertifiedPractitioner), much later in my learning journey—after I had already completed all the labs and finalized my notes. As a result, my notes follow an inherently different approach.
+I was introduced to the invaluable BSCP guides, such as those by [JuanBotes](https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study) and [DingyShark](https://github.com/DingyShark/BurpSuiteCertifiedPractitioner), much later in my learning journey, after I had already completed all the labs and finalized my notes. As a result, my notes follow an inherently different approach.
 
 Instead of classifying the labs and the notes based on specific vulnerabilities, I’ve organized them according to their respective functionalities. This approach felt more intuitive to me, not only for preparing for the exam but also for developing a comprehensive mental map of black-box web application penetration testing in general.
 
